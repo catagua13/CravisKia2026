@@ -1,0 +1,8 @@
+.env
+node_modules/
+# Archivos que dejan las pruebas
+fuente/pruebas/out-prueba.html
+fuente/pruebas/seen.txt
+__pycache__/
+# Video de referencia: es de otra persona, se queda solo en este computador
+*.mp4

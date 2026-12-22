@@ -1,0 +1,21 @@
+{
+  "name": "cravis-1600",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Teléfono CRAVIS 1600 con Soccer League y el servidor de CravisApp (PostgreSQL)",
+  "main": "servidor.js",
+  "scripts": {
+    "start": "node servidor.js",
+    "lista": "node servidor.js lista",
+    "liberar": "node servidor.js liberar",
+    "preparar-base": "node preparar-base.js",
+    "armar": "python fuente/os/build.py index.html",
+    "probar": "node fuente/pruebas/todas.js index.html"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
+}
